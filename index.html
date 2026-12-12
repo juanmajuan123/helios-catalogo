@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HELIOS · Ropa de marca en Celaya</title>
+  <meta name="description" content="Ropa, calzado y accesorios de marca, seleccionados uno por uno. Pide por WhatsApp.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="logo.png">
+  <meta property="og:image" content="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="logo.png" alt="" width="34" height="34">
+      <span>HELIOS</span>
+    </a>
+    <button class="bag-btn" id="bagBtn" aria-label="Abrir tu bolsa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Zm3 0a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      <span class="bag-label">Bolsa</span>
+      <span class="bag-count" id="bagCount">0</span>
+    </button>
+  </header>
+
+  <section class="hero">
+    <h1>Prendas de marca, elegidas una por una.</h1>
+    <p>Levi's, Wrangler, Guess, Express, ALDO y más. Ropa nueva y seminueva revisada pieza por pieza, con descuentos reales. Entregas en Celaya.</p>
+  </section>
+
+  <nav class="cats" id="cats" aria-label="Categorías"></nav>
+
+  <section class="tools" aria-label="Filtros">
+    <div class="genders" id="genders" role="group" aria-label="Género"></div>
+    <div class="tools-right">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Marca, talla o color" aria-label="Buscar">
+      </label>
+      <select id="sort" aria-label="Ordenar">
+        <option value="">Destacados</option>
+        <option value="desc">Mayor descuento</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="dsc">Precio: mayor a menor</option>
+      </select>
+    </div>
+  </section>
+
+  <p class="count" id="count" role="status"></p>
+  <main class="grid" id="grid"></main>
+
+  <!-- Ficha de producto -->
+  <div class="scrim" id="scrim" hidden></div>
+  <dialog class="sheet" id="sheet" aria-labelledby="pName">
+    <button class="close" data-close aria-label="Cerrar">×</button>
+    <div class="sheet-grid">
+      <div class="gallery">
+        <div class="main-photo"><img id="pPhoto" alt=""></div>
+        <div class="thumbs" id="pThumbs"></div>
+      </div>
+      <div class="info">
+        <p class="info-meta" id="pMeta"></p>
+        <h2 id="pName"></h2>
+        <p class="info-desc" id="pDesc"></p>
+        <div class="info-price" id="pPrice"></div>
+        <p class="info-stock" id="pStock"></p>
+        <button class="primary" id="pAdd">Agregar a la bolsa</button>
+        <p class="fine">Pago por transferencia. Te confirmo disponibilidad y entrega por WhatsApp.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Bolsa -->
+  <aside class="bag" id="bag" aria-label="Tu bolsa" aria-hidden="true">
+    <div class="bag-head">
+      <h2>Tu bolsa</h2>
+      <button class="close" id="bagClose" aria-label="Cerrar">×</button>
+    </div>
+    <ul class="bag-items" id="bagItems"></ul>
+    <div class="bag-foot">
+      <div class="row"><span>Total</span><strong id="bagTotal">$0</strong></div>
+      <p class="saving" id="bagSaving" hidden></p>
+      <input id="buyer" type="text" placeholder="Tu nombre" aria-label="Tu nombre">
+      <button class="primary" id="send">Enviar pedido por WhatsApp</button>
+      <p class="fine">Pago por transferencia bancaria.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <footer class="foot">
+    <img src="logo.png" alt="HELIOS" width="44" height="44">
+    <p>HELIOS · Celaya, Guanajuato</p>
+    <p><a href="https://wa.me/525650168995" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p>
+  </footer>
+
+  <script src="productos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
