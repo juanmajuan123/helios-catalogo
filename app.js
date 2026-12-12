@@ -1,6 +1,6 @@
 // HELIOS — catálogo estático (GitHub Pages) + bolsa + pedido por WhatsApp
 (() => {
-  const WHATSAPP = "524681265166";
+  const WHATSAPP = "524611265166";
   const P = (window.PRODUCTOS || []);
   const CATS = ["Todo", "Camisas", "Pantalones", "Calzado", "Gorras", "Ocio"];
   const GENS = ["Todos", "Hombre", "Mujer", "Unisex"];
