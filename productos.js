@@ -1,44 +1,6 @@
 // Generado por generar_catalogo.py — no lo edites a mano
 window.PRODUCTOS = [
  {
-  "id": 1,
-  "nombre": "Gorra Columbia Original",
-  "categoria": "Gorras",
-  "genero": "Unisex",
-  "condicion": "Nuevo",
-  "descripcion": "Gorra Columbia nueva, color café con blanco, ajustable.",
-  "precio": 250.0,
-  "antes": 299.0,
-  "stock": 1,
-  "fotos": []
- },
- {
-  "id": 2,
-  "nombre": "Gorra Gatorade",
-  "categoria": "Gorras",
-  "genero": "Unisex",
-  "condicion": "Usado",
-  "descripcion": "Gorra gatorade edicion especial, ajustable, buen estado.",
-  "precio": 180.0,
-  "antes": 249.0,
-  "stock": 1,
-  "fotos": [
-   "gorra_2_F1.jpg"
-  ]
- },
- {
-  "id": 3,
-  "nombre": "Chess set",
-  "categoria": "Ocio",
-  "genero": "",
-  "condicion": "Usado",
-  "descripcion": "Ajedrez profesional 50 cm portatil, usado, buen estado.",
-  "precio": 299.0,
-  "antes": 499.0,
-  "stock": 1,
-  "fotos": []
- },
- {
   "id": 4,
   "nombre": "Steve Madden",
   "categoria": "Calzado",
@@ -1574,23 +1536,6 @@ window.PRODUCTOS = [
   "stock": 1,
   "fotos": [
    "zapatos_116_F1.jpg"
-  ]
- },
- {
-  "id": 133,
-  "nombre": "Monarca",
-  "categoria": "Ocio",
-  "genero": "Unisex",
-  "condicion": "Usado",
-  "descripcion": "Electroacústica, Manita, Capo, Funda, Detalle en el mastil y en el amplificador, Se escucha hermoso, Cuerdas nuevas.",
-  "precio": 999.0,
-  "antes": 1499.0,
-  "stock": 1,
-  "fotos": [
-   "guitarra_133_F1.jpg",
-   "guitarra_133_F2.jpg",
-   "guitarra_133_F3.jpg",
-   "guitarra_133_F4.jpg"
   ]
  }
 ];
